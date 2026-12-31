@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.faiqplay.rickshawlahorerush",
+        "sha256_cert_fingerprints": ["57:36:04:CB:E4:F9:19:54:7C:20:8B:99:33:84:C8:4B:47:4A:2C:87:BA:09:30:EB:6F:DC:D3:D8:6C:85:9A:29"]
+      }
+    }]
