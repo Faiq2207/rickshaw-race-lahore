@@ -1,5 +1,5 @@
 /* Keeps the game on the phone. It opens from the saved copy at once, and a newer version is fetched quietly for next time. */
-const C = 'rickshaw-v6';
+const C = 'rickshaw-v7';
 const FILES = ['/', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png'];
 
 self.addEventListener('install', e => {
